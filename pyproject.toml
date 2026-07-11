@@ -1,0 +1,30 @@
+[project]
+name = "med-python-course"
+version = "0.1.0"
+description = "医学生 Python 编程实践课程（两周 14 堂课）"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pandas>=2.2",
+    "numpy>=1.26",
+    "matplotlib>=3.8",
+    "seaborn>=0.13",
+    "streamlit>=1.36",
+    "scikit-learn>=1.5",
+    "requests>=2.32",
+    "beautifulsoup4>=4.12",
+    "pymupdf>=1.24",        # PDF 文本提取（第 9 课）
+    "openai>=1.40",         # 调用大模型（第 10-11 课，兼容多数 OpenAI 协议接口）
+    "python-dotenv>=1.0",   # 管理 API Key
+    "biopython>=1.83",      # PubMed 检索（第 8 课）
+]
+
+[dependency-groups]
+dev = [
+    "jupyter>=1.0",
+    "ruff>=0.6",            # 代码检查/格式化
+    "pytest>=8.0",
+]
+
+[tool.ruff]
+line-length = 100

@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+*.joblib
+*.pdf
+*.png
+patients_clean.csv
+report.md
+downloads/
+.pytest_cache/
