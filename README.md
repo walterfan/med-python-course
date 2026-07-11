@@ -45,35 +45,32 @@
 | **Python 3.11+** | 编程语言 | 医学界最流行、库最多、AI 全用它 |
 | **[uv](https://github.com/astral-sh/uv)** | 依赖/环境管理器 | 比 pip 快 10-100 倍，一条命令搞定环境，**告别"依赖地狱"** |
 | **[opencode](https://opencode.ai)** + 大模型 | AI 编程搭子 | 报错看不懂？让 AI 边解释边帮你改，像有个学长坐旁边 |
-| **VS Code / Cursor** | 编辑器 | 写代码的地方，有智能提示 |
+| **VS Code / PyCharm** | 编辑器 | 写代码的地方，有智能提示 |
 | **Git** | 版本管理 | 代码写崩了能"吃后悔药"回到上一版 |
 
 ### 🚀 快速开始（复制粘贴即可）
+1. 用 git 把本课程克隆到本地（先装好 Git）
 
 ```bash
-# 1. 用 git 把本课程克隆到本地（先装好 Git；地址换成本仓库的实际地址）
-git clone https://github.com/你的用户名/med-python-course.git
+git clone git@github.com:walterfan/med-python-course.git
+```
 
-# 2. 装 uv（macOS / Linux，一行搞定）
+2. 装 uv（macOS / Linux，一行搞定）
+
+```bash
 curl -LsSf https://astral.sh/uv/install.sh | sh
+```
 
-# 3. 进课程目录
+3. 进课程目录，一键装好所有依赖 + 建虚拟环境（uv 的魔法时刻 ✨）
+
+```bash
 cd med-python-course
-
-# 4. 一键装好所有依赖 + 建虚拟环境（uv 的魔法时刻 ✨）
 uv sync
+```
 
-# 5. 试跑第 2 课：让电脑帮你算 BMI
-uv run python lessons/lesson02_syntax/bmi.py
+4. 课程网站（浏览 14 堂课讲义/源码 + 交互 demo）
 
-# 6. 跑个网站看看（第 7 课）
-uv run streamlit run lessons/lesson07_streamlit/dashboard.py
-
-# 7. 大结局：科研自动化助手（第 14 课，检索→下载→总结→生成 report.md）
-uv run python lessons/lesson14_capstone/research_assistant.py "AI radiology"
-# 无 API Key 也能跑，自动降级只出检索报告；报告生成在该课目录下的 report.md
-
-# 8. 课程网站（浏览 14 堂课讲义/源码 + 交互 demo）
+```bash
 uv run streamlit run site/Home.py
 # 浏览器打开后，左侧边栏有：课程讲义 / BMI计算器 / 临床数据看板
 ```
@@ -114,14 +111,27 @@ med-python-course/
 ├── pyproject.toml               # uv 依赖清单（环境的"配方"）
 ├── .env.example                 # API Key 模板（第10课用，复制成 .env）
 ├── docs/                        # 每堂课的完整讲义（剧本）
-│   └── lesson01.md ... lesson14.md
+│   ├── lesson01.md ... lesson14.md   # 14 集详细讲义（概念+逐行拆解+排错+练习+科研视角）
+│   ├── research_methods.md      # 📐 科研方法学附录（研究设计/统计检验/报告规范/伦理）
+│   ├── glossary.md              # 📖 术语表（全课程概念速查）
+│   ├── cheatsheet.md            # ⚡ 代码速查表（忘了语法就来查）
+│   ├── appendix.md              # 终端与 Git 保命手册
+│   └── instructor/              # 讲师手册（教学目标/时间分配/易错点/答案要点）
 ├── lessons/                     # 每堂课能跑的示例代码（道具）
-│   ├── lesson01_setup/hello.py
-│   ├── lesson02_syntax/bmi.py
-│   └── ...
+│   ├── lesson02_syntax/         # 每课含：主脚本 + 进阶版 + exercises_solution.py（练习参考答案）
+│   │   ├── bmi.py               #   基础版
+│   │   ├── bmi_pro.py           #   进阶版（批量/交互/eGFR）
+│   │   └── exercises_solution.py
+│   └── ...                      # 其余各课结构类似
 └── data/
     └── patients_sample.csv      # 200 个"假患者"（合成数据，绝对安全）
 ```
+
+> 📚 **配套速查资源**（学到哪忘到哪时来翻）：
+> - 方法学不牢？→ [`docs/research_methods.md`](docs/research_methods.md)
+> - 术语记不住？→ [`docs/glossary.md`](docs/glossary.md)
+> - 语法忘光光？→ [`docs/cheatsheet.md`](docs/cheatsheet.md)
+> - 每课练习都配了参考答案 `lessons/lessonNN_*/exercises_solution.py`，**先自己写再对答案**。
 
 ---
 
@@ -139,4 +149,4 @@ med-python-course/
 代码能帮你省时间、少犯错、把精力留给真正需要"人"的临床判断和科研思考。
 但它**替代不了**你的医学判断和伦理责任。工具再香，医生还是你。
 
-> 现在，打开终端，敲下 `uv sync`，第一集开始。🎬
+> 现在，打开终端，跟着「快速开始」四步走，第一集开始。🎬

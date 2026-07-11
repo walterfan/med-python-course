@@ -7,5 +7,13 @@ __pycache__/
 *.png
 patients_clean.csv
 report.md
+lessons/lesson03_files/summary.txt
+lessons/lesson03_files/dept_cardiology.txt
+lessons/lesson05_pandas_stats/summary_stats.csv
+lessons/lesson05_pandas_stats/exercise_summary.csv
 downloads/
+lessons/lesson08_pubmed/results.csv
+lessons/lesson08_pubmed/exercise2_results.csv
 .pytest_cache/
+lessons/lesson09_pdf/paper_text.txt
+lessons/lesson09_pdf/pages/
