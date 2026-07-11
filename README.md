@@ -101,6 +101,8 @@ opencode
 2. 🔍 **让 AI 解释，不只是给答案**——问"为什么"，理解了才是你的。
 3. ✋ **不懂的代码不要跑**——尤其涉及删文件、发网络请求的，先搞明白它要干嘛。
 
+> 📖 还没装好 opencode？看附录《opencode 保命手册》：[`docs/appendix_opencode.md`](docs/appendix_opencode.md)（安装 / 配大模型 / 使用姿势）
+
 ---
 
 ## 📂 你会得到什么（目录结构）
@@ -116,6 +118,7 @@ med-python-course/
 │   ├── glossary.md              # 📖 术语表（全课程概念速查）
 │   ├── cheatsheet.md            # ⚡ 代码速查表（忘了语法就来查）
 │   ├── appendix.md              # 终端与 Git 保命手册
+│   ├── appendix_opencode.md     # 🤖 opencode 保命手册（安装/配大模型/使用）
 │   └── instructor/              # 讲师手册（教学目标/时间分配/易错点/答案要点）
 ├── lessons/                     # 每堂课能跑的示例代码（道具）
 │   ├── lesson02_syntax/         # 每课含：主脚本 + 进阶版 + exercises_solution.py（练习参考答案）
